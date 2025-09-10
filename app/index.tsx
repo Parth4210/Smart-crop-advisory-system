@@ -2,26 +2,14 @@ import React from 'react';
 import {StyleSheet, Button, View, Text, Alert, TouchableOpacity} from 'react-native';
 import HomeBtn from "../components/HomeBtn";
 
+type Screen = 'login' | 'registration' | 'forget-pass' | 'dashboard' | 'weather-alerts' | 'market-price' | 'crop-recommendor' | 'photo-based-detection' ;
+
+
 const App = () => {
   return (
+
     <View style={styles.container}>
-      <HomeBtn
-        title="Crop recommendor"
-        onPress={() => Alert.alert("Saved!")}
-      />
-      <HomeBtn
-        title="Weather based alerts"
-        onPress={() => Alert.alert("Saved!")}
-      />
-      <HomeBtn
-        title="Market Price tracking"
-        onPress={() => Alert.alert("Saved!")}
-      />
-      <HomeBtn
-        title="Feedback"
-        onPress={() => Alert.alert("Saved!")}
-      />
-    
+      
     </View>
   );
 };
